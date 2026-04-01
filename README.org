@@ -8,3 +8,4 @@ Dynamically memoizing Lisp functions.
 | commit  | 8b43ac6                                                         |
 | systems | fare-memoization                                                |
 |---------+-----------------------------------------------------------------|
+ 
