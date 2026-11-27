@@ -5,7 +5,7 @@ Dynamically memoizing Lisp functions.
 
 |---------+-----------------------------------------------------------------|
 | source  | git:https://gitlab.common-lisp.net/frideau/fare-memoization.git |
-| commit  | 8b43ac6                                                         |
+| commit  | 30d8f47                                                         |
 | systems | fare-memoization                                                |
 |---------+-----------------------------------------------------------------|
   
